@@ -2,10 +2,10 @@
   "name": "nextjs-template",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
     "export": "next export",
-    "start": "next start",
+    "start": "node init && next start",
     "lint": "next lint",
     "prepare": "husky install"
   },
